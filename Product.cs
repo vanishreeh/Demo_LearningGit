@@ -1,1 +1,2 @@
 class Product {}
+int productId;
